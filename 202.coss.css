@@ -67,7 +67,7 @@ body
 	background-color:#313131;
 	color:#b9b9b9;
 	text-align:left;
-	background-image:url('');
+	background-image:url('./200.webp');
 	z-index:3;
 }
 p
@@ -312,7 +312,7 @@ h2
 .zen-resources ul
 {
 	padding-bottom:200px;
-	background:url('sponsorts.png') no-repeat 50% 100%;
+	background:url('./text.webp') no-repeat 50% 100%;
 }
 .design-archives li,
 .zen-resources li
